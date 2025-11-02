@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>طريق إلى الجنة | موقع قرآني</title>
+
+<!-- Open Graph (الصورة هنا ممكن تتبدل براحتك) -->
+<meta property="og:title" content="طريق إلى الجنة | موقع قرآني" />
+<meta property="og:description" content="انضموا إلينا لحفظ القرآن والكورسات مع الشيخ عبدالله الطحاوي. التسجيل عبر الواتساب." />
+<meta property="og:image" content="https://i.ibb.co/9rjLhSg/mushaf.jpg" />
+<meta property="og:type" content="website" />
+
+<style>
+  :root{
+    --maxw:1100px;
+    --card-bg: rgba(255,255,255,0.03);
+    --glass: rgba(0,0,0,0.65);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;font-family: 'Arial', sans-serif;background:#000;color:#fff}
+  body{
+    background-color:#000; /* solid black background as requested */
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  /* Animated rainbow gradient used for headings/text highlights */
+  .rainbow {
+    background: linear-gradient(90deg,
+      #ff0057 0%,
+      #ff8a00 15%,
+      #ffd500 30%,
+      #2be34a 45%,
+      #22d3ee 60%,
+      #6b6bff 75%,
+      #d24bff 90%);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbowShift 8s linear infinite;
+    font-weight:700;
+  }
+  @keyframes rainbowShift{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:28px auto;
+    padding:20px;
+    position:relative;
+  }
+
+  header{
+    text-align:center;
+    padding:18px;
+    border-radius:12px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 2px solid rgba(255,255,255,0.04);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+  }
+  header h1{margin:0;font-size:26px;color:#fff}
+  header .sub{margin-top:6px;color:rgba(255,255,255,0.85)}
+
+  /* fancy separator */
+  .fuse{
+    height:8px;border-radius:50px;margin:18px 0;
+    background: linear-gradient(90deg,#ff0057,#ffbd00,#00ffd5,#4b8bff,#bf00ff);
+    background-size:300% 100%;
+    animation: fuseAnim 6s linear infinite;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.55);
+  }
+  @keyframes fuseAnim{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+  .card{
+    background:var(--glass);
+    padding:18px;
+    margin:16px 0;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.04);
+  }
+  .card h2{margin:6px 0 12px;color:#fff;font-size:20px}
+  .card p{color:#fff9;margin:8px 0;line-height:1.7}
+
+  /* ensure main text large & readable */
+  .important{font-size:16px;color:#fff;font-weight:700;text-shadow:0 3px 10px rgba(0,0,0,0.6)}
+
+  /* Icons row */
+  .icons{display:flex;gap:14px;justify-content:center;align-items:center;margin-top:12px;flex-wrap:wrap}
+  .icons a{
+    width:78px;height:78px;border-radius:50%;display:inline-flex;justify-content:center;align-items:center;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:3px solid rgba(255,255,255,0.04);
+    box-shadow:0 12px 30px rgba(0,0,0,0.6);
+    text-decoration:none;
+  }
+  .icons img{width:40px;height:40px;filter:drop-shadow(0 3px 6px rgba(0,0,0,0.6))}
+
+  /* long list readable */
+  .long{ max-width:960px;margin:0 auto;text-align:right;direction:rtl;}
+  .long p{color:#fff;margin:6px 0;font-size:15px}
+
+  footer{ text-align:center;color:#fff7;margin:18px 0;font-size:13px }
+
+  /* Heart with mushaf inside (visual "open-graph style" heart on page) */
+  .heart-wrap{display:flex;justify-content:center;margin:18px 0}
+  .heart{
+    width:160px;height:160px;
+    background-image: url('https://i.ibb.co/9rjLhSg/mushaf.jpg');
+    background-size: cover;
+    background-position: center;
+    clip-path: path('M0.5 0.25 C0.5 0.05, 0.85 0, 0.95 0.25 C1.05 0.45, 0.8 0.65, 0.5 0.9 C0.2 0.65 -0.05 0.45 0.05 0.25 C0.15 0 0.5 0.05 0.5 0.25 Z');
+    /* fallback for browsers not supporting path(): use polygon heart shape approx */
+    /* polygon fallback below via SVG inline if needed */
+    border: 4px solid rgba(255,255,255,0.06);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    position:relative;
+  }
+  /* If clip-path path not supported, use SVG heart fallback below in HTML */
+
+  /* Make rainbow headings also accessible (large) */
+  .lead { font-size:20px; font-weight:700; color:#fff; text-shadow:0 3px 12px rgba(0,0,0,0.6) }
+
+  @media (max-width:720px){
+    .icons a{width:62px;height:62px}
+    .icons img{width:32px;height:32px}
+    .heart{width:120px;height:120px}
+  }
+</style>
+</head>
+<body>
+
+  <div class="wrap" role="main">
+    <header>
+      <h1><span class="rainbow">طريق إلى الجنة</span></h1>
+      <div class="sub important">الشيخ عبدالله الطحاوي — <span style="color:#ffd54f">01142021362</span> &nbsp; | &nbsp; إدارة الجروب: الشيخ عمر &nbsp; | &nbsp; مدير الإدارة: الشيخ حذيفة</div>
+    </header>
+
+    <div class="fuse" aria-hidden="true"></div>
+
+    <!-- Heart visual (if browser doesn't support clip-path(path) the inline SVG below will show) -->
+    <div class="heart-wrap" aria-hidden="false">
+      <!-- Use SVG heart with image fill for wide compatibility -->
+      <svg width="160" height="160" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قلب مصحف">
+        <defs>
+          <pattern id="mushafPattern" patternUnits="objectBoundingBox" width="1" height="1">
+            <image href="https://i.ibb.co/9rjLhSg/mushaf.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200" />
+          </pattern>
+        </defs>
+        <path d="M100 170 L30 105 C5 80 5 45 45 45 C70 45 85 70 100 90 C115 70 130 45 155 45 C195 45 195 80 170 105 Z"
+          fill="url(#mushafPattern)" stroke="rgba(255,255,255,0.06)" stroke-width="3" />
+        <!-- small heart overlay -->
+        <text x="100" y="115" text-anchor="middle" font-size="34" fill="rgba(255,255,255,0.92)" style="font-weight:700">❤</text>
+      </svg>
+    </div>
+
+    <section class="card" aria-labelledby="courses">
+      <h2 id="courses" class="lead"><span class="rainbow">الكورسات المتاحة</span></h2>
+      <p class="important">🕋 كورس الأحكام + الحفظ — <strong style="color:#ffd54f">150 ج</strong></p>
+      <p class="important">📘 كورس الأحكام فقط — <strong style="color:#ffd54f">100 ج</strong></p>
+      <p class="important">📖 الحفظ فقط — <strong style="color:#ffd54f">50 ج</strong></p>
+      <p style="margin-top:10px;color:#fff9">للتسجيل: التواصل على الخاص عبر الواتساب أو داخل جروب الطريق إلى الجنة.</p>
+    </section>
+
+    <div class="fuse" aria-hidden="true"></div>
+
+    <section class="card long" aria-labelledby="benefits">
+      <h2 id="benefits" class="lead"><span class="rainbow">فوائد القرآن والكورسات وشكر للجروب</span></h2>
+      <!-- 50 Lines -->
+      <p>1. قراءة القرآن تزيد الإيمان وتفتح أبواب الرحمة.</p>
+      <p>2. حفظ القرآن يهدئ النفس ويقوي الروح.</p>
+      <p>3. فهم الأحكام يساعد على تطبيق الشريعة بسهولة.</p>
+      <p>4. المشاركة في الكورسات تقوي الصلة بالله.</p>
+      <p>5. الجلسة اليومية مع القرآن تزيد التركيز الذهني.</p>
+      <p>6. تعلم التجويد يرفع قيمة القراءة ويزيد الخشوع.</p>
+      <p>7. تحفيظ الأطفال يزرع فيهم القيم والأخلاق.</p>
+      <p>8. الاختبارات الأسبوعية تعزز التقدم والمتابعة.</p>
+      <p>9. الجائزة والشهادات تزيد الحافز والاستمرارية.</p>
+      <p>10. مشاركة الفوائد مع الأصدقاء تزيد الأجر والثواب.</p>
+      <p>11. التواصل مع الشيخ عبدالله يساعد على التوجيه الصحيح.</p>
+      <p>12. قراءة القرآن قبل النوم تريح القلب والعقل.</p>
+      <p>13. الالتزام بالكورسات يساعد على الاستفادة القصوى.</p>
+      <p>14. بيئة الجروب تشجع على الالتزام والمثابرة.</p>
+      <p>15. متابعة الأخبار القرآنية تزيد من المعرفة الدينية.</p>
+      <p>16. فهم معاني الآيات يعمق الإيمان والروحانية.</p>
+      <p>17. التطبيق العملي للأحكام يقوي الشخصية الأخلاقية.</p>
+      <p>18. العمل الجماعي في حفظ القرآن يزيد الألفة والمحبة.</p>
+      <p>19. الدروس المسجلة تمكن من مراجعة المادة في أي وقت.</p>
+      <p>20. الجلسات الجماعية تشجع على التفاعل والمشاركة.</p>
+      <p>21. تبادل الخبرات مع المشاركين يزيد من التعلم.</p>
+      <p>22. الدعم النفسي من المجموعة يساعد على الالتزام.</p>
+      <p>23. تقديم الأسئلة يوضح المفاهيم الغامضة.</p>
+      <p>24. حفظ القرآن كامل يعزز الصبر والمثابرة.</p>
+      <p>25. التحفيز من الشهادات يزيد الطموح الدائم.</p>
+      <p>26. الجو الروحاني في الجروب يزيد التركيز الذهني.</p>
+      <p>27. الانضمام للمجموعة يزيد من الالتزام اليومي.</p>
+      <p>28. التواصل مع الآخرين يزيد الألفة والمودة.</p>
+      <p>29. حفظ سور قصيرة يعزز الثقة بالنفس.</p>
+      <p>30. التعلم الجماعي يشجع على الالتزام والجدية.</p>
+      <p>31. قراءة معاني القرآن تزيد الحكمة والفهم.</p>
+      <p>32. الالتزام بالمواعيد يحسن الانضباط الذاتي.</p>
+      <p>33. الاستماع للتلاوة الصحيحة يزيد الخشوع.</p>
+      <p>34. متابعة الدروس على القناة تساعد على المراجعة.</p>
+      <p>35. حفظ الأحكام يرفع القدر الديني لدى المتعلم.</p>
+      <p>36. قراءة القرآن في المسجد تزيد الأجر والثواب.</p>
+      <p>37. مشاركة الفيديوهات تعم الفائدة على الجميع.</p>
+      <p>38. تعلم الأساليب الصحيحة يضمن الفهم السليم.</p>
+      <p>39. الاهتمام بالتجويد يزيد جمال القراءة وتأثيرها.</p>
+      <p>40. مراجعة الدروس السابقة تدعم الاستمرارية.</p>
+      <p>41. النقاش الجماعي يوضح الأفكار ويزيد الفائدة.</p>
+      <p>42. الالتزام بالتعلم اليومي يزيد التقدم السريع.</p>
+      <p>43. تشجيع الآخرين يزيد من الروح الجماعية.</p>
+      <p>44. تكريم المتفوقين يحفز الآخرين على الاجتهاد.</p>
+      <p>45. التعلم عبر الرسائل يساعد على التذكر الدائم.</p>
+      <p>46. حضور الاجتماعات يزيد التفاعل والإيجابية.</p>
+      <p>47. متابعة الأخبار الدينية تحافظ على الوعي الديني.</p>
+      <p>48. الشكر والامتنان في الجروب يزيد المودة بين الأعضاء.</p>
+      <p>49. تبادل النصائح القرآنية يحسن الأداء العام.</p>
+      <p>50. كل عضو في الجروب جزء مهم من طريقنا إلى الجنة.</p>
+    </section>
+
+    <div class="fuse" aria-hidden="true"></div>
+
+    <section class="card" aria-labelledby="join">
+      <h2 id="join" class="lead"><span class="rainbow">انضم وانطلق</span></h2>
+
+      <div class="icons" role="navigation" aria-label="روابط">
+        <a href="https://chat.whatsapp.com/ETg7OFML2b7JRRw1OQ8e98" target="_blank" title="جروب واتساب">
+          <img src="https://img.icons8.com/fluency/48/000000/whatsapp.png" alt="واتساب">
+        </a>
+
+        <a href="https://whatsapp.com/channel/0029VbC9IEF42Dchvc1eiy3i" target="_blank" title="قناة واتساب">
+          <img src="https://img.icons8.com/fluency/48/000000/youtube-play.png" alt="قناة">
+        </a>
+
+        <a href="https://t.me/lhkfjykvc8626?direct" target="_blank" title="قناة تلجرام">
+          <img src="https://img.icons8.com/fluency/48/000000/telegram-app.png" alt="تلجرام">
+        </a>
+      </div>
+
+      <p style="margin-top:12px;color:#fff9">نرحب بكم في طريق إلى الجنة — انضم الآن وابدأ الحفظ والتدريب.</p>
+    </section>
+
+    <footer>
+      <p>© طريق إلى الجنة — إدارة الجروب: الشيخ عبدالله الطحاوي — 01142021362</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
